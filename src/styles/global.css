@@ -23,7 +23,6 @@ body.markdown-body>.site-main {
 
 body.markdown-body>footer {
     margin-top: 2rem;
-    margin-bottom: 3rem;
 }
 
 body.markdown-body :is(h1, h2, h3, h4, h5, h6) {

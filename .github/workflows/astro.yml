@@ -44,6 +44,8 @@ jobs:
           GITHUB_REPO_OWNER: ${{ github.repository_owner }}
           GITHUB_REPO_ID: ${{ github.event.repository.node_id }}
           GITHUB_REPO_NAME: ${{ github.event.repository.name }}
+          SITE_TITLE: ${{ vars.SITE_TITLE }}
+          SITE_DESCRIPTION: ${{ vars.SITE_DESCRIPTION }}
           
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
